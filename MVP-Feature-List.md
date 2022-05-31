@@ -18,7 +18,7 @@ Music Hunt, a Product Hunt clone, is a website that allows users to discover, up
 * Logged in users can make, edit, and delete comments.
 * All users can view comments on tracks.
 
-## 5. Likes
+## 5. Upvotes
 * Logged in users can upvote tracks and comments.
 * All users can see how many upvotes exist on a track or comment.
 
