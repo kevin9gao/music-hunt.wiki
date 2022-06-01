@@ -5,7 +5,7 @@
 | id             | integer   | not null, primary key |
 | username       | string    | not null, unique      |
 | full_name      | string    | not null              |
-| created_at     | datetime  | not null              |
+| created_at     | timestamp  | not null              |
 | hashedPassword | string    | not null              |
 ## songs
 | column name | data type | details               |
@@ -13,7 +13,7 @@
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
 | artistId   | integer   | not null, foreign key |
-| created_at  | datetime  | not null              |
+| created_at  | timestamp  | not null              |
 * `artistId` references `users` table
 ## songUpvotes
 | column name | data type | details               |
@@ -43,8 +43,8 @@
 | body        | text      |                       |
 | userId      | integer   | not null, foreign key |
 | songId      | integer   | not null, foreign key |
-| created_at  | datetime  | not null              |
-| edited_at   | datetime  |                       |
+| created_at  | timestamp  | not null              |
+| edited_at   | timestamp  |                       |
 * `userId` references `users` table
 * `songId` references `songs` table
 ## commentUpvotes
