@@ -31,3 +31,7 @@
       * So that I can change and update the image of the song.
       * So that I can reupload the MP3 file of the song.
 ### Deleting Songs
+* As a logged in user, I want to be able to delete my posted songs by clicking a Delete button associated with the specific song.
+  * When I'm on the songs/:songid or users/:userid/songs pages:
+    * I can click "Delete" to permanently delete a song I have posted. 
+      * So that when I no longer want to have a song posted on my account, I can remove it.
