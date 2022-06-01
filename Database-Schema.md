@@ -36,3 +36,22 @@
 | genreId     | integer   | not null, foreign key |
 * `songId` references `songs` table
 * `genreId` references `genres` table
+## comments
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| body        | text      |                       |
+| userId      | integer   | not null, foreign key |
+| songId      | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| edited_at   | datetime  |                       |
+* `userId` references `users` table
+* `songId` references `songs` table
+## commentUpvotes
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| userId      | integer   | not null, foreign key |
+| commentId   | integer   | not null, foreign key |
+* `userId` references `users` table
+* `commentId` references `comments` table
