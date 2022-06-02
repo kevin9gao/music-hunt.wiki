@@ -13,6 +13,7 @@
 Acceptance Criteria:
 * There should be a sign-up form that pops up when the user clicks on the "Sign Up" button.
 * If the form is submitted with invalid data, the form should re-render with error messages.
+* There should be a "Cancel" button on the form, that when clicked, redirects the user back to the home page without signing up.
 * The website should log the user in after successfully submitting a sign up form, and redirect them to the songs page.
 
 ### Log In
@@ -27,6 +28,7 @@ Acceptance Criteria:
 Acceptance Criteria:
 * There should be a log in form that pops up when the user clicks on the "Log In" button.
 * If the form is submitted with invalid data, the form should re-render with error messages.
+* There should be a "Cancel" button on the form, that when clicked, redirects the user back to the home page without logging in.
 * The website should log the user in after successful submission, and redirect them to the songs page.
 
 ### Demo Login
