@@ -73,6 +73,11 @@ Acceptance Criteria:
 
 # BONUS
 ## Search Function
+* As an unregistered and unauthorized user, I want to be able to search for the songs or users that match the keyword I typed in.
+  * When I'm on the `/` page, there should be a search bar:
+     * I can click the search bar and type in any keywords
+        * I can click the "Search" button to search the keyword I typed in.
+           *  That should redirect me to a result page that contains songs and users whose name contains the keyword I searched.
 
 ## Genre Collections
 * As a logged in user, I want to be able to upload a song and tag it with a genre tag.
