@@ -3,16 +3,16 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Songs
 * A logged in user may delete their own tracks without causing a redirect or refresh
-    * `DELETE /songs/:songId`
+    * `DELETE /songs/:id`
 * A logged in user may update their own tracks without causing a redirect or refresh
-    * `PUT /songs/:songId`
+    * `PUT /songs/:id`
 
 ## Comments
 * A logged in user may delete their own comments without causing a redirect or refresh
-    * `DELETE /songs/:songId`
+    * `DELETE /comments/:id`
 * A logged in user may update their own comments without causing a redirect or refresh
-    * `PUT /songs/:songId`
+    * `PUT /comments/:id`
 
 ## Upvotes
 * A logged in user may remove their own upvotes without causing a redirect or refresh
-    * `DELETE /songs/:songId`
+    * `DELETE /songUpvotes/:id` or `DELETE /commentUpvotes/:id`
