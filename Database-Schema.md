@@ -12,8 +12,10 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
-| artistId   | integer   | not null, foreign key |
-| created_at  | timestamp  | not null              |
+| artistId    | integer   | not null, foreign key |
+| albumArt    | string    |                       |
+| description | text      |                       |
+| created_at  | timestamp | not null              |
 * `artistId` references `users` table
 ## songUpvotes
 | column name | data type | details               |
