@@ -62,7 +62,7 @@ Acceptance Criteria:
 
 Acceptance Criteria:
 * There should be a list of songs available on the home page. 
-* The user should be able to select a song of interest and see songs details/information (name, artist, play button).
+* The user should be able to select a song of interest and see songs details/information (name, artist, play button, etc.).
 * There should be a button that allows the user to play and pause the song.
 * The logged in user should be able to upvote and comment on the selected song.
 
