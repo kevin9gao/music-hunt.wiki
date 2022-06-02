@@ -65,6 +65,10 @@ Acceptance Criteria:
   * When I'm on the `/songs/:songid` or `/users/:userid/songs` pages:
     * I can click "Delete" to permanently delete a song I have posted. 
       * So that when I no longer want to have a song posted on my account, I can remove it.
+Acceptance Criteria:
+ * There should be a confirmation form that pops up when user clicks the "delete" song.
+ * When use confirms the deletion, the song should be permanently removed from the application.
+ * Delete button of a song should only be accessible by original poster of the song.
 
 # BONUS
 ## Search Function
