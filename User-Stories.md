@@ -51,6 +51,13 @@ Acceptance Criteria:
       * So that I can change and update the description of the song.
       * So that I can change and update the image of the song.
       * So that I can reupload the MP3 file of the song.
+
+Acceptance Criteria: 
+ * There should be a button that opens the edit form.
+ * Edit button should not be accessible by user that is not logged in nor by a user that is not the original poster of the song.
+ * Edit form should allow user to: delete, change, and update the description of the song; change or remove the image of the song; reupload the file of the song.
+ * There should be a "cancel" button on the form that closes the edit form.
+ * There should be a "save changes" button on the form that permanently updates the song.
 ### Deleting Songs
 * As a logged in user, I want to be able to delete my posted songs by clicking a Delete button associated with the specific song.
   * When I'm on the `/songs/:songid` or `/users/:userid/songs` pages:
