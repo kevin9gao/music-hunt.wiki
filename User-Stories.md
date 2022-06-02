@@ -53,6 +53,7 @@ Acceptance Criteria:
       * So that I can change and update the description of the song.
       * So that I can change and update the image of the song.
       * So that I can reupload the MP3 file of the song.
+
 Acceptance Criteria: 
  * There should be a button that opens the edit form.
  * Edit button should not be accessible by user that is not logged in nor by a user that is not the original poster of the song.
@@ -64,6 +65,7 @@ Acceptance Criteria:
   * When I'm on the `/songs/:songid` or `/users/:userid/songs` pages:
     * I can click "Delete" to permanently delete a song I have posted. 
       * So that when I no longer want to have a song posted on my account, I can remove it.
+
 Acceptance Criteria:
  * There should be a confirmation form that pops up when user clicks the "delete" song.
  * When use confirms the deletion, the song should be permanently removed from the application.
