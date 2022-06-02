@@ -10,6 +10,10 @@
     * When I enter invalid data on the sign-up form:
         * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
             * So that I can try again without needing to refill forms I entered valid data into.
+Acceptance Criteria:
+* There should be a sign-up form that pops up when the user clicks on the "Sign Up" button.
+* If the form is submitted with invalid data, the form should re-render with error messages.
+* The website should log the user in after successfully submitting a sign up form, and redirect them to the songs page.
 ### Log In
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
     * When I'm on the `/login` page:
@@ -19,6 +23,10 @@
     * When I enter invalid data in the log-in form:
         * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
             * So that I can try again without needing to refill forms I entered valid data into.
+Acceptance Criteria:
+* There should be a log in form that pops up when the user clicks on the "Log In" button.
+* If the form is submitted with invalid data, the form should re-render with error messages.
+* The website should log the user in after successful submission, and redirect them to the songs page.
 ### Demo Login
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
     * When I'm on either the `/signup` or `/login` pages:
