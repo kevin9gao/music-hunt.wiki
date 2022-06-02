@@ -45,7 +45,27 @@ Acceptance Criteria:
                 * `POST/user/logout`
 ## Songs
 ### Uploading Songs
+* As a logged in user, I can upload new songs to my profile...
+    * So that I can share my music to others and get exposure.
+
+Acceptance Criteria:
+* There should be an upload button in the user's profile page directed to /songs/new page to upload a new song.
+* The user can write in song details and submit an mp3 or mp4 file.
+* If the form is submitted with invalid data or file types, the form should re-render with error messages.
+* if the form is submitted correctly, the user should be redirected to the /songs page.
+
 ### Viewing/Listening To Songs
+* As a logged out user, I want to be able to browse the website and view all the available songs...
+    * So that I can listen to new songs from many different artists.
+* As a logged in user, I want to be able to browse the website and view all the available songs...
+    * So that I can listen, comment, and rate new songs from many different artists.
+
+Acceptance Criteria:
+* There should be a list of songs available on the home page. 
+* The user should be able to select a song of interest and see songs details/information (name, artist, play button).
+* There should be a button that allows the user to play and pause the song.
+* The logged in user should be able to upvote and comment on the selected song.
+
 ### Editing Songs
 * As a logged in user, I want to be able to edit my posted songs by clicking an Edit button associated with my song post.
   * When I'm on the `/songs/:songid` or `/users/:userid/songs` pages:
