@@ -54,3 +54,9 @@ Acceptance Criteria:
   * When I'm on the `/songs/:songid` or `/users/:userid/songs` pages:
     * I can click "Delete" to permanently delete a song I have posted. 
       * So that when I no longer want to have a song posted on my account, I can remove it.
+
+# BONUS
+## Search Function
+
+## Genre Collections
+
