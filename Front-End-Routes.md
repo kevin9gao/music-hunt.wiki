@@ -18,4 +18,13 @@ Route to page:
 Route from page:
 * `POST /users/login`
 
+## `/users/signup`
+This page displays a sign up form
+
+Route to page:
+* `GET /users/signup`
+
+Route from page:
+* `POST /users/signup`
+
 
