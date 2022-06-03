@@ -32,17 +32,26 @@ Acceptance Criteria:
 * The website should log the user in after successful submission, and redirect them to the songs page.
 
 ### Demo Login
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-    * When I'm on either the `/signup` or `/login` pages:
+* As an unregistered and unauthorized user, I would like an easy to find button on homepage to allow me to visit the site as a guest without signing up or logging in.
+    * When I'm on the homepage:
         * I can click on a Demo User button to log me in and allow me access as a normal user.
             * So that I can test the site's features and functionality without needing to stop and enter credentials.
-                * `GET /demoUser/login` `POST /demoUser/login`
+
+Acceptance Criteria:
+* There should be a "Demo Log In" button on the homepage.
+* The website should log the user in as a test user, and redirect the user to the songs page.
+* There should be a "Demo Log Out" button, that when clicked, redirects the user back to the home page without logging in.
+
 ### Log Out
 * As a logged-in user, I want to log out via an easy to find `/logout` button on the navigation bar.
     * While on any page of the site:
         * I can log out of my account and be redirected to the home page displaying music.
             * So that I can easily log out to keep my information secure.
-                * `POST/user/logout`
+
+Acceptance Criteria:
+* There should be a "Log Out" button on the home page or profile page.
+* When users click the "Log Out" button, log the user out and redirect them to the home page.
+
 ## Songs
 ### Uploading Songs
 * As a logged in user, I can upload new songs to my profile...
@@ -98,6 +107,11 @@ Acceptance Criteria:
      * I can click the search bar and type in any keywords
         * I can click the "Search" button to search the keyword I typed in.
            *  That should redirect me to a result page that contains songs and users whose name contains the keyword I searched.
+
+Acceptance Criteria:
+* There should be a search bar and a search button on the nav bar of the home page.
+* Any user can type keywords into the search bar and click the Search button.
+* If the search bar is not empty and the user clicks the search button, the user will be redirected to a list of songs and users whose name contains the keyword that the user typed.
 
 ## Genre Collections
 * As a logged in user, I want to be able to upload a song and tag it with a genre tag.
