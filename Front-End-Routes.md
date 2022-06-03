@@ -38,3 +38,23 @@ Route to page:
 
 Routes from page: 
 * `GET /users/:id`
+
+## `/songs`
+This page displays a table of all songs
+
+Route to page:
+* `GET /songs`
+
+Routes from page:
+* `GET /songs/:id`
+* `DELETE /songs/:id`
+* `PUT /songs/:id`
+
+## `/songs/new`
+This page displays a form for uploading a new song
+
+Route to page:
+* `GET /songs/new`
+
+Routes from page:
+* `POST /songs`
