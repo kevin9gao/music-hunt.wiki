@@ -15,7 +15,7 @@ This page displays a log in form
 Route to page:
 * `GET /users/login`
 
-Route from page:
+Routes from page:
 * `POST /users/login`
 
 ## `/users/signup`
@@ -24,7 +24,14 @@ This page displays a sign up form
 Route to page:
 * `GET /users/signup`
 
-Route from page:
+Routes from page:
 * `POST /users/signup`
 
+## `/users`
+This page displays a table of all users
 
+Route to page:
+* `GET /users`
+
+Routes from page: 
+* `GET /users/:id`
