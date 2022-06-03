@@ -8,3 +8,11 @@ A navbar is displayed across all pages of the app, and contains links to:
 * `GET /users/logout`
 * `GET /songs`
 * `GET /songs/new`
+
+## `/users/login`
+This page displays a log in form
+Route to page:
+* `GET /users/login`
+Route from page:
+* `POST /users/login`
+
