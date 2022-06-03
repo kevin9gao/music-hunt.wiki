@@ -14,5 +14,7 @@ This web app uses the following API routes to dynamically update the page to cre
     * `PUT /songs/:id`
 
 ## Upvotes (BONUS)
+* A logged in user may add an upvote to a song without causing a redirect or refresh
+    * `CREATE /songUpvotes`
 * A logged in user may remove their own upvotes without causing a redirect or refresh
     * `DELETE /songUpvotes/:id` or `DELETE /commentUpvotes/:id`
