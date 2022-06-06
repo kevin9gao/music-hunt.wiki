@@ -46,7 +46,7 @@
 | userId      | integer   | not null, foreign key |
 | songId      | integer   | not null, foreign key |
 | created_at  | timestamp  | not null              |
-| edited_at   | timestamp  |                       |
+| updated_at  | timestamp  | not null              |
 * `userId` references `users` table
 * `songId` references `songs` table
 ## commentUpvotes
