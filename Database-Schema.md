@@ -29,7 +29,7 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| name        | string    | not null              |
+| name        | string    | not null, unique      |
 ## songGenres
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
