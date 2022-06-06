@@ -1,5 +1,13 @@
 # Front End Routes
 
+## `/`
+This page displays the home page
+
+Route to page:
+* `GET /`
+
+Routes from page:
+
 # Navbar
 A navbar is displayed across all pages of the app, and contains links to:
 * `GET /users`
