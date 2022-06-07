@@ -5,6 +5,7 @@
 | id             | integer   | not null, primary key |
 | username       | string    | not null, unique      |
 | full_name      | string    | not null              |
+| email          | string    | not null, unique      |
 | created_at     | timestamp  | not null              |
 | hashedPassword | string    | not null              |
 ## songs
