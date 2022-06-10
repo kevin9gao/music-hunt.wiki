@@ -6,7 +6,8 @@
 | email          | string    | not null, unique      |
 | username       | string    | not null, unique      |
 | full_name      | string    | not null              |
-| email          | string    | not null, unique      |
+| profilePic     | string    |                       |
+| biography      | text      |                       |
 | created_at     | timestamp  | not null              |
 | hashedPassword | string    | not null              |
 ## songs
